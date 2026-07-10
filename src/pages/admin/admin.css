@@ -1,0 +1,65 @@
+/* src/pages/admin/admin.css */
+
+.admin-content-view {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 24px;
+}
+
+.admin-inline-header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+}
+
+.admin-tab-body {
+  margin-top: 16px;
+}
+
+.admin-nav-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.admin-tab-btn {
+  background: none;
+  border: 1px solid transparent;
+  color: var(--grey-600, #64748b);
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.admin-tab-btn:hover {
+  background-color: var(--grey-100, #f1f5f9);
+  color: var(--grey-900, #0f172a);
+}
+
+.admin-tab-btn.is-active {
+  background-color: var(--green-light, #d1fae5);
+  color: var(--green-dark, #065f46);
+  font-weight: 600;
+}
+
+.module-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

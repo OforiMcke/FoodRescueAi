@@ -1,0 +1,97 @@
+/* Job Card Structure */
+.job-card {
+  border-left: 4px solid var(--green-mid);
+}
+.job-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+.job-meta,
+.timeline-section,
+.feedback-msg {
+  font-size: 12px;
+}
+.job-meta {
+  margin-top: 2px;
+}
+
+/* Pickup & Delivery Grid */
+.locations-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+.location-box {
+  background: var(--grey-100);
+  padding: 8px;
+  border-radius: 6px;
+}
+.location-box div {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+/* Timeline Tracking */
+.timeline-title {
+  font-weight: 600;
+  color: var(--grey-600);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 11px;
+}
+.timeline-row {
+  display: flex;
+  gap: 8px;
+  color: var(--grey-600);
+  margin-bottom: 3px;
+}
+.timeline-time {
+  color: var(--green-mid);
+  font-weight: 600;
+}
+
+/* Camera Media Controls */
+.media-container {
+  margin-bottom: 12px;
+}
+.camera-video,
+.camera-preview {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+.camera-video {
+  max-width: 400px;
+}
+.camera-preview {
+  max-width: 300px;
+  border: 2px solid var(--green-mid);
+}
+
+/* Alert Notifications */
+.feedback-msg {
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+.feedback-success {
+  background: var(--green-light);
+  color: var(--green-dark);
+}
+.feedback-error {
+  background: var(--red-light);
+  color: var(--red);
+}
+
+/* Explicit Action Spacing */
+.action-card h3 {
+  margin-bottom: 12px;
+}
+.btn-action-submit {
+  padding: 10px 24px;
+  font-size: 14px;
+}

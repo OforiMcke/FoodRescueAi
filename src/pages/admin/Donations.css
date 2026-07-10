@@ -1,0 +1,58 @@
+.donations-header {
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  margin-bottom: 1rem;
+}
+
+.donations-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.status-filter-select {
+  width: auto;
+  min-width: 160px;
+}
+
+.table-responsive-wrapper {
+  overflow-x: auto;
+}
+
+.item-name-cell {
+  font-weight: 500;
+}
+
+.actions-btn-group {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.terminal-badge {
+  font-size: 12px;
+}
+
+/* Modal Form Layouts */
+.modal-form-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-error-message {
+  color: var(--red);
+  font-size: 12px;
+}
+
+.modal-help-text {
+  font-size: 12px;
+  color: var(--grey-600);
+}
+
+.modal-actions-right {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  margin-top: 8px;
+}

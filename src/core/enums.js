@@ -1,0 +1,38 @@
+// src/core/enums.js
+
+const DonationStatus = Object.freeze({
+  PREDICTED: "PREDICTED",
+  CONFIRMED: "CONFIRMED",
+  MATCHED: "MATCHED",
+
+  MANUAL_LOG: "MANUAL LOG",
+  PENDING_MATCH: "PENDING MATCH",
+  OFFERED: "OFFERED",
+  ACCEPTED: "ACCEPTED",
+  ASSIGNED: "ASSIGNED",
+  PICKED_UP: "PICKED UP",
+  EN_ROUTE: "EN ROUTE",
+  DELIVERED: "DELIVERED",
+
+  // Terminal failures
+  CANCELLED: "CANCELLED",
+  SPOILED: "SPOILED",
+});
+
+const UserRole = Object.freeze({
+  DONOR: "DONOR",
+  RECIPIENT: "RECIPIENT",
+  VOLUNTEER: "VOLUNTEER",
+  ADMIN: "ADMIN",
+});
+
+const EventType = Object.freeze({
+  "DONATION CREATED": "DONATION CREATED",
+  "DONATION STATUS CHANGED": "DONATION STATUS CHANGED",
+  "USER CREATED": "USER CREATED",
+  "MATCH CREATED": "MATCH CREATED",
+  "ROUTE UPDATED": "ROUTE UPDATED",
+  "COMPLIANCE EVENT": "COMPLIANCE EVENT",
+});
+
+export { DonationStatus, UserRole, EventType };
